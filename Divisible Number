@@ -1,0 +1,10 @@
+#Write a program to check if a number is divisible ny another number or not
+print("enter a number(numerator)")
+numn=int(input())
+print("enter an number (denominator)")
+numd=int(input())
+
+if numn%numd==0:
+    print(numn, " is divisible by", numd)
+else:
+    print(numn, "is not divisible by", numd)
